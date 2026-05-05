@@ -1,0 +1,11 @@
+com\microservices\customerservice\config\RabbitMqConfig.class
+com\microservices\customerservice\Controller\CustomerController.class
+com\microservices\customerservice\Service\CustomerService.class
+com\microservices\customerservice\entity\Customers.class
+com\microservices\customerservice\dto\CustomerEvent.class
+com\microservices\customerservice\RabbitMq\CustomerProducer.class
+com\microservices\customerservice\CustomerserviceApplication.class
+com\microservices\customerservice\RabbitMq\CustomerConsumer.class
+com\microservices\customerservice\dto\CustomerDto.class
+com\microservices\customerservice\repository\CustomerRepository.class
+com\microservices\customerservice\Service\Impl\CustomerServiceImpl.class

@@ -1,0 +1,11 @@
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\repository\CustomerRepository.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\Controller\CustomerController.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\Service\CustomerService.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\CustomerserviceApplication.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\Service\Impl\CustomerServiceImpl.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\dto\CustomerEvent.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\RabbitMq\CustomerConsumer.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\RabbitMq\CustomerProducer.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\dto\CustomerDto.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\entity\Customers.java
+E:\ProjectEvmp\customerservice\src\main\java\com\microservices\customerservice\config\RabbitMqConfig.java
